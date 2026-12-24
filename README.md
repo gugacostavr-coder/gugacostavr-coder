@@ -1,6 +1,6 @@
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=gugacostavr-coder&label=Profile+views&color=0e75b6&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=gugacostavr-coder&label=Profile+views&color=555555&style=flat)
 
 </div>
 
@@ -10,11 +10,20 @@
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavocostadeoliveira)
 
-📜 9 anos em qualidade de software e atuação em TI desde 2008. Já liderei equipes de QA, estruturei processos e indicadores e fui Product Owner de uma iniciativa de automação. Sigo com a mão na massa, da análise de requisitos à automação.
+📜 9 anos em qualidade de software e atuação em TI desde 2008. Vou da análise de requisitos à automação, com a mão na massa.
+
+🎓 Tecnólogo em Redes de Computadores, com MBA em Qualidade de Software, MBA em Gestão de Projetos e Negócios em TI e pós-graduação em Desenvolvimento de Sistemas com C#.
 
 🤖 Aplico **IA a testes**: agentes e integrações via MCP.
 
 ---
+
+## 🧭 Liderança
+
+- Coordenei equipes de testes manuais e automatizados
+- Estruturei processos, padrões e indicadores de qualidade
+- Fui Product Owner de uma iniciativa de automação
+- Mentoria e evolução técnica do time
 
 ## 🏆 Certificações
 
@@ -45,16 +54,14 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
+## 💻 Sistemas operacionais
+
+![Windows](https://img.shields.io/badge/Windows-555555?style=flat)
+![Linux](https://img.shields.io/badge/Linux-555555?style=flat&logo=linux&logoColor=white)
+
 ## 🛠️ Projetos próprios
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-
-- **SaaS de agendamento para salões e barbearias**: dados isolados por estabelecimento (RLS), reserva pública sem conta, PWA, e uma bateria de testes que inclui concorrência, acessibilidade e sabotagem de regras. _(repositório privado)_
+- **SaaS de agendamento para salões e barbearias**: dados isolados por estabelecimento (RLS), reserva pública sem conta, PWA, e uma bateria de testes que inclui concorrência, acessibilidade e sabotagem de regras. Feito com TypeScript, Next.js e Supabase. _(repositório privado)_
 
 ## 🌎 Idiomas
 
